@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f2f2f2;
+    transition: 0.3s;
+}
+
+.dark {
+    background: #1e1e1e;
+    color: #fff;
+}
+
+.container {
+    max-width: 520px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.dark .container {
+    background: #2c2c2c;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.task-form,
+.filters {
+    display: flex;
+    gap: 8px;
+    margin: 15px 0;
+}
+
+input, select, button {
+    padding: 8px;
+}
+
+button {
+    cursor: pointer;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    background: #eaeaea;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+}
+
+.dark li {
+    background: #3a3a3a;
+}
+
+.task-info {
+    display: flex;
+    justify-content: space-between;
+}
+
+.high { color: red; }
+.medium { color: orange; }
+.low { color: green; }
+
+.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.actions button {
+    margin-left: 5px;
+}
